@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us &amp; Data Deletion Request — Block Puzzle Blast</title>
+  <meta
+    name="description"
+    content="Contact Block Puzzle Blast support or submit an account and personal data deletion request via email."
+  />
+  <style>
+    :root {
+      --bg: #f6f7fb;
+      --surface: #ffffff;
+      --header-bg: linear-gradient(135deg, #1b1642 0%, #2d2168 60%, #3b2a8c 100%);
+      --text: #1f2430;
+      --muted: #5a6275;
+      --border: #e4e7f0;
+      --accent: #4c3ce6;
+      --accent-hover: #3c2ed1;
+      --accent-soft: #eef0ff;
+      --danger: #d93b52;
+      --danger-soft: #fff2f4;
+      --danger-border: #f8c6ce;
+      --success: #168a53;
+      --success-soft: #edfbf3;
+      --success-border: #bcead0;
+      --input-bg: #fbfcfe;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background: var(--header-bg);
+      color: #ffffff;
+      padding: 44px 20px 58px;
+      text-align: center;
+    }
+
+    header .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      padding: 5px 14px;
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    header h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.7rem, 4vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      margin: 0 auto;
+      max-width: 640px;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: 0.98rem;
+    }
+
+    .header-nav {
+      margin-top: 20px;
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .header-nav a {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+
+    .header-nav a:hover {
+      background: rgba(255, 255, 255, 0.22);
+      text-decoration: none;
+    }
+
+    .header-nav a.active {
+      background: #ffffff;
+      color: #1b1642;
+      border-color: #ffffff;
+    }
+
+    main {
+      max-width: 840px;
+      margin: -28px auto 56px;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: clamp(22px, 4vw, 44px);
+      box-shadow: 0 10px 30px rgba(27, 22, 66, 0.07);
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      background: var(--accent-soft);
+      border: 1px solid #d9ddff;
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 28px;
+      font-size: 0.92rem;
+    }
+
+    .meta-grid div strong {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      margin-bottom: 2px;
+    }
+
+    h2 {
+      margin: 32px 0 14px;
+      font-size: 1.28rem;
+      color: #16192c;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2:first-of-type {
+      margin-top: 8px;
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 1.04rem;
+      color: #252a40;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul, ol {
+      margin: 0 0 16px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 0.88em;
+      background: #f1f3f9;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    .highlight-box {
+      background: #f9fafc;
+      border-left: 4px solid var(--accent);
+      border-radius: 0 10px 10px 0;
+      padding: 14px 18px;
+      margin: 16px 0 22px;
+    }
+
+    .highlight-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .warning-box {
+      background: var(--danger-soft);
+      border: 1px solid var(--danger-border);
+      border-left: 4px solid var(--danger);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 16px 0 20px;
+      font-size: 0.93rem;
+    }
+
+    .warning-box strong {
+      color: #a61e33;
+    }
+
+    .warning-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .info-banner {
+      display: none;
+      background: var(--accent-soft);
+      border: 1px solid #cfd5ff;
+      border-radius: 10px;
+      padding: 12px 15px;
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: #262c52;
+    }
+
+    .info-banner.visible {
+      display: block;
+    }
+
+    /* Form styles */
+    .request-form {
+      margin-top: 18px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .form-grid .form-group {
+      margin-bottom: 0;
+    }
+
+    .form-group.full-width {
+      grid-column: 1 / -1;
+    }
+
+    label {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: #1c2033;
+    }
+
+    .required-mark {
+      color: var(--danger);
+      margin-left: 2px;
+    }
+
+    .field-hint {
+      font-size: 0.83rem;
+      color: var(--muted);
+      margin-top: -2px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    select,
+    textarea {
+      width: 100%;
+      font: inherit;
+      font-size: 0.95rem;
+      color: var(--text);
+      background: var(--input-bg);
+      border: 1.5px solid #d5dae8;
+      border-radius: 10px;
+      padding: 11px 13px;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      background: #ffffff;
+      box-shadow: 0 0 0 3px rgba(76, 60, 230, 0.14);
+    }
+
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .checkbox-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      background: #fafbfe;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 14px;
+      cursor: pointer;
+      font-weight: 500;
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+
+    .checkbox-card input[type="checkbox"] {
+      margin-top: 3px;
+      width: 18px;
+      height: 18px;
+      accent-color: var(--accent);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      border-radius: 10px;
+      padding: 12px 20px;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.08s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      text-decoration: none;
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--text);
+      border-color: #d2d7e6;
+    }
+
+    .btn-secondary:hover {
+      background: #f4f6fc;
+      border-color: #b8c0da;
+      text-decoration: none;
+    }
+
+    .btn-small {
+      font-size: 0.88rem;
+      padding: 9px 14px;
+    }
+
+    /* Email prepared / fallback panel */
+    .mail-preview {
+      display: none;
+      margin-top: 22px;
+      background: var(--success-soft);
+      border: 1px solid var(--success-border);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+
+    .mail-preview.visible {
+      display: block;
+    }
+
+    .mail-preview h3 {
+      margin: 0 0 6px;
+      color: var(--success);
+      font-size: 1.05rem;
+    }
+
+    .mail-preview p {
+      font-size: 0.92rem;
+      margin-bottom: 12px;
+    }
+
+    .preview-box {
+      background: #ffffff;
+      border: 1px solid #d5e8dd;
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 0.84rem;
+      line-height: 1.55;
+      white-space: pre-wrap;
+      word-break: break-word;
+      color: #1f2430;
+      margin-bottom: 14px;
+      max-height: 260px;
+      overflow-y: auto;
+    }
+
+    .preview-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .copy-status {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--success);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 20px;
+      font-size: 0.93rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: #f3f5fb;
+      font-weight: 700;
+      color: #1c2033;
+    }
+
+    .step-list {
+      list-style: none;
+      padding: 0;
+      margin: 14px 0 20px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .step-list li {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      background: #fafbfe;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 0;
+    }
+
+    .step-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.86rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 18px 16px 36px;
+    }
+
+    footer a {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    @media (max-width: 640px) {
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      table, thead, tbody, th, td, tr {
+        display: block;
+      }
+      thead {
+        display: none;
+      }
+      tr {
+        margin-bottom: 12px;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      td {
+        border: none;
+        border-bottom: 1px solid var(--border);
+      }
+      td:last-child {
+        border-bottom: none;
+      }
+      td::before {
+        content: attr(data-label);
+        display: block;
+        font-weight: 700;
+        font-size: 0.8rem;
+        color: var(--muted);
+        margin-bottom: 3px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="badge">Support &amp; Data Privacy</div>
+    <h1>Block Puzzle Blast — Contact Us &amp; Data Deletion</h1>
+    <p>Submit an account or data deletion request by email, or contact our support team about your privacy rights.</p>
+    <nav class="header-nav" aria-label="Legal and support navigation">
+      <a href="contact-us.html" class="active" aria-current="page">Contact &amp; Data Deletion</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="card">
+      <div class="meta-grid">
+        <div>
+          <strong>Application Name</strong>
+          Block Puzzle Blast
+        </div>
+        <div>
+          <strong>Package ID</strong>
+          com.showmoon.blockspuzzleblast
+        </div>
+        <div>
+          <strong>Support Email</strong>
+          <a href="mailto:shehawy.ai.work@gmail.com">shehawy.ai.work@gmail.com</a>
+        </div>
+        <div>
+          <strong>Processing Time</strong>
+          Within 30 days
+        </div>
+      </div>
+
+      <div class="highlight-box">
+        <p>
+          Need to delete your <strong>Block Puzzle Blast</strong> account or synced cloud data? Fill out the form below
+          and click <strong>Send Request by Email</strong>. Your email app will open with a pre-filled request addressed
+          to <a href="mailto:shehawy.ai.work@gmail.com">shehawy.ai.work@gmail.com</a>. Once you send the email, we will
+          verify ownership and permanently delete your requested data within <strong>30 days</strong>.
+        </p>
+      </div>
+
+      <h2 id="request-form">1. Submit a Data Deletion or Contact Request</h2>
+      <p>
+        Please send the email from the <strong>same email address</strong> linked to your Block Puzzle Blast account so
+        we can verify your identity quickly.
+      </p>
+
+      <form id="deletionForm" class="request-form" novalidate>
+        <div class="form-grid">
+          <div class="form-group full-width">
+            <label for="requestType">Request Type <span class="required-mark" aria-hidden="true">*</span></label>
+            <select id="requestType" name="requestType" required>
+              <option value="Delete Account and All Cloud Data" selected>
+                Delete My Account &amp; All Cloud Data (Permanent)
+              </option>
+              <option value="Delete Specific Data Only (Keep Account)">
+                Delete Specific Data Only — Keep Account (e.g., Leaderboard / Stats)
+              </option>
+              <option value="Children's Privacy / Parental Data Request">
+                Children's Privacy / Parental Data Deletion Request
+              </option>
+              <option value="Data Access or General Support Inquiry">
+                General Support / Data Access Inquiry
+              </option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="accountEmail">
+              Account / Contact Email <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="email"
+              id="accountEmail"
+              name="accountEmail"
+              placeholder="name@example.com"
+              autocomplete="email"
+              required
+            />
+            <span class="field-hint">The email used to sign in (or where we can reply to you).</span>
+          </div>
+
+          <div class="form-group">
+            <label for="displayName">In-Game Display Name</label>
+            <input
+              type="text"
+              id="displayName"
+              name="displayName"
+              maxlength="32"
+              placeholder="e.g., Player123 (optional)"
+            />
+            <span class="field-hint">Shown on your Profile screen and Leaderboard.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="signInMethod">Sign-In Method</label>
+            <select id="signInMethod" name="signInMethod">
+              <option value="Email & Password">Email &amp; Password</option>
+              <option value="Google Sign-In">Google Sign-In</option>
+              <option value="Guest Mode (No Account)">Guest Mode (Local Device Only)</option>
+              <option value="Not Sure">Not Sure</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="platform">Device Platform</label>
+            <select id="platform" name="platform">
+              <option value="Android (Google Play)">Android (Google Play)</option>
+              <option value="iOS (Apple App Store)">iOS (Apple App Store)</option>
+              <option value="Other / Both">Other / Both</option>
+            </select>
+          </div>
+
+          <div class="form-group full-width">
+            <div id="guestNotice" class="info-banner" role="status">
+              <strong>Playing as a Guest?</strong> Guest progress is stored only locally on your device—no cloud
+              account is created on our servers. You can delete all local game data immediately by clearing app data
+              in your device settings or uninstalling <strong>Block Puzzle Blast</strong>. You can still send us an
+              email below if you have any questions.
+            </div>
+          </div>
+
+          <div class="form-group full-width">
+            <label for="details">Additional Details</label>
+            <textarea
+              id="details"
+              name="details"
+              placeholder="Optional: Specify which data you want deleted (if keeping your account) or include any helpful context."
+            ></textarea>
+          </div>
+        </div>
+
+        <div id="deletionWarning" class="warning-box">
+          <p>
+            <strong>Important:</strong> Deleting your cloud account permanently removes your authentication record,
+            synced high scores, career stats, leaderboard entry, and gem balance. This action cannot be undone.
+          </p>
+        </div>
+
+        <label id="confirmWrapper" class="checkbox-card" for="confirmDelete">
+          <input type="checkbox" id="confirmDelete" name="confirmDelete" required />
+          <span>
+            I confirm that I am the owner of this account (or the parent/legal guardian) and understand that account
+            and cloud data deletion is permanent and cannot be undone.
+          </span>
+        </label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">
+            Send Request by Email
+          </button>
+          <a
+            class="btn btn-secondary"
+            href="mailto:shehawy.ai.work@gmail.com?subject=Account%20%26%20Data%20Deletion%20Request%20%E2%80%94%20Block%20Puzzle%20Blast"
+          >
+            Open Blank Email Directly
+          </a>
+        </div>
+
+        <noscript>
+          <p style="margin-top: 14px; font-size: 0.92rem; color: #5a6275;">
+            JavaScript is disabled in your browser. Please email us directly at
+            <a href="mailto:shehawy.ai.work@gmail.com?subject=Account%20%26%20Data%20Deletion%20Request%20%E2%80%94%20Block%20Puzzle%20Blast">shehawy.ai.work@gmail.com</a>
+            with your account email address, in-game display name, and whether you want full account deletion or
+            specific data deleted.
+          </p>
+        </noscript>
+      </form>
+
+      <section id="mailPreview" class="mail-preview" aria-live="polite">
+        <h3>Email Draft Ready</h3>
+        <p>
+          Your default email app should open with your request pre-filled to
+          <strong>shehawy.ai.work@gmail.com</strong>. Click <strong>Send</strong> in your email app to submit the
+          request. If your email app did not open automatically, use one of the options below:
+        </p>
+        <div id="previewBox" class="preview-box"></div>
+        <div class="preview-actions">
+          <a id="retryMailtoBtn" class="btn btn-primary btn-small" href="#">Open Mail App</a>
+          <a
+            id="openGmailBtn"
+            class="btn btn-secondary btn-small"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Open in Gmail Web
+          </a>
+          <button type="button" id="copyRequestBtn" class="btn btn-secondary btn-small">
+            Copy Email Text
+          </button>
+          <span id="copyStatus" class="copy-status" role="status"></span>
+        </div>
+      </section>
+
+      <h2>2. How Data Deletion Works</h2>
+      <ol class="step-list">
+        <li>
+          <span class="step-num">1</span>
+          <div>
+            <strong>Submit your email request:</strong> Use the form above (or email
+            <a href="mailto:shehawy.ai.work@gmail.com">shehawy.ai.work@gmail.com</a> directly) with the email address
+            associated with your Block Puzzle Blast account.
+          </div>
+        </li>
+        <li>
+          <span class="step-num">2</span>
+          <div>
+            <strong>Identity verification:</strong> To protect your account from unauthorized deletion, we verify that
+            the request originates from the registered email address (or verified parent/guardian for children's privacy
+            requests).
+          </div>
+        </li>
+        <li>
+          <span class="step-num">3</span>
+          <div>
+            <strong>Permanent deletion &amp; confirmation:</strong> Within <strong>30 days</strong>, we permanently
+            erase your Supabase authentication record and cloud profile data, and reply by email to confirm completion.
+          </div>
+        </li>
+      </ol>
+
+      <h2>3. What Data Is Deleted vs. Retained</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Data Category</th>
+            <th>Action Taken</th>
+            <th>Retention Period</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="Data Category"><strong>Account Identifiers</strong><br />(User UUID, email address)</td>
+            <td data-label="Action Taken">Permanently deleted from Supabase Authentication upon account deletion.</td>
+            <td data-label="Retention Period">Deleted within 30 days of verified request.</td>
+          </tr>
+          <tr>
+            <td data-label="Data Category"><strong>Cloud Profile &amp; Progress</strong><br />(Display name, avatar, high score, gems, games played, lines cleared, best combo, ad-removal flag)</td>
+            <td data-label="Action Taken">Permanently deleted from our cloud database (<code>public.profiles</code>).</td>
+            <td data-label="Retention Period">Deleted within 30 days of verified request.</td>
+          </tr>
+          <tr>
+            <td data-label="Data Category"><strong>Global Leaderboard Entry</strong><br />(Public display name, avatar, high score, best combo)</td>
+            <td data-label="Action Taken">Automatically removed when your cloud profile is deleted (or reset upon partial deletion request).</td>
+            <td data-label="Retention Period">Removed within 30 days of verified request.</td>
+          </tr>
+          <tr>
+            <td data-label="Data Category"><strong>Local Device Data</strong><br />(Guest progress, local settings, cached config)</td>
+            <td data-label="Action Taken">Stored only on your device. Clear app storage in device settings or uninstall the app to delete immediately.</td>
+            <td data-label="Retention Period">Controlled directly by you on your device.</td>
+          </tr>
+          <tr>
+            <td data-label="Data Category"><strong>Store Purchase Records</strong><br />(Google Play / Apple App Store billing receipts)</td>
+            <td data-label="Action Taken">Not stored on our servers. Managed exclusively by Google Play or Apple for tax, accounting, and fraud prevention.</td>
+            <td data-label="Retention Period">Subject to Google Play or Apple retention policies.</td>
+          </tr>
+          <tr>
+            <td data-label="Data Category"><strong>Advertising Telemetry</strong><br />(Google AdMob ad requests &amp; diagnostics)</td>
+            <td data-label="Action Taken">Processed by Google AdMob under Google's privacy policy. You can reset your Advertising ID or opt out of personalized ads in device settings.</td>
+            <td data-label="Retention Period">Subject to Google's retention policies.</td>
+          </tr>
+          <tr>
+            <td data-label="Data Category"><strong>Support Email Correspondence</strong></td>
+            <td data-label="Action Taken">Used strictly to verify, process, and confirm your deletion or privacy request.</td>
+            <td data-label="Retention Period">Retained only as needed to document compliance with your request.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>4. Deleting Local Data on Your Device (Guest Users)</h2>
+      <p>
+        If you played <strong>Block Puzzle Blast</strong> in <strong>Guest Mode</strong> without signing in, we do not
+        store any personal account data on our servers. You can erase all locally stored game data immediately:
+      </p>
+      <ul>
+        <li>
+          <strong>Android:</strong> Open <em>Settings &gt; Apps &gt; Block Puzzle Blast &gt; Storage &amp; cache</em>,
+          then tap <strong>Clear storage / Clear data</strong> (or uninstall the app).
+        </li>
+        <li>
+          <strong>iOS:</strong> Press and hold the <strong>Block Puzzle Blast</strong> app icon and select
+          <strong>Remove App &gt; Delete App</strong>.
+        </li>
+      </ul>
+
+      <h2>5. Direct Contact Information</h2>
+      <p>
+        For privacy questions, parental requests under COPPA / GDPR / Google Play Families Policy, or general support,
+        you can reach us directly at:
+      </p>
+      <ul>
+        <li><strong>App:</strong> Block Puzzle Blast (<code>com.showmoon.blockspuzzleblast</code>)</li>
+        <li>
+          <strong>Email:</strong>
+          <a href="mailto:shehawy.ai.work@gmail.com">shehawy.ai.work@gmail.com</a>
+        </li>
+        <li>
+          <strong>Privacy Policy:</strong>
+          <a href="privacy-policy.html">Read our full Privacy Policy</a>
+        </li>
+      </ul>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 Block Puzzle Blast. All rights reserved. &middot;
+    <a href="privacy-policy.html">Privacy Policy</a>
+  </footer>
+
+  <script>
+    (function () {
+      const SUPPORT_EMAIL = "shehawy.ai.work@gmail.com";
+      const APP_NAME = "Block Puzzle Blast";
+      const PACKAGE_ID = "com.showmoon.blockspuzzleblast";
+
+      const form = document.getElementById("deletionForm");
+      const requestTypeEl = document.getElementById("requestType");
+      const accountEmailEl = document.getElementById("accountEmail");
+      const displayNameEl = document.getElementById("displayName");
+      const signInMethodEl = document.getElementById("signInMethod");
+      const platformEl = document.getElementById("platform");
+      const detailsEl = document.getElementById("details");
+      const confirmDeleteEl = document.getElementById("confirmDelete");
+      const confirmWrapper = document.getElementById("confirmWrapper");
+      const deletionWarning = document.getElementById("deletionWarning");
+      const guestNotice = document.getElementById("guestNotice");
+
+      const mailPreview = document.getElementById("mailPreview");
+      const previewBox = document.getElementById("previewBox");
+      const retryMailtoBtn = document.getElementById("retryMailtoBtn");
+      const openGmailBtn = document.getElementById("openGmailBtn");
+      const copyRequestBtn = document.getElementById("copyRequestBtn");
+      const copyStatus = document.getElementById("copyStatus");
+
+      let lastPlainText = "";
+
+      function updateConditionalUI() {
+        const isInquiry = requestTypeEl.value === "Data Access or General Support Inquiry";
+        deletionWarning.style.display = isInquiry ? "none" : "block";
+        confirmWrapper.style.display = isInquiry ? "none" : "flex";
+        confirmDeleteEl.required = !isInquiry;
+
+        const isGuest = signInMethodEl.value === "Guest Mode (No Account)";
+        guestNotice.classList.toggle("visible", isGuest);
+      }
+
+      requestTypeEl.addEventListener("change", updateConditionalUI);
+      signInMethodEl.addEventListener("change", updateConditionalUI);
+      updateConditionalUI();
+
+      function buildEmailPayload() {
+        const requestType = requestTypeEl.value.trim();
+        const accountEmail = accountEmailEl.value.trim();
+        const displayName = displayNameEl.value.trim() || "Not provided";
+        const signInMethod = signInMethodEl.value.trim();
+        const platform = platformEl.value.trim();
+        const details = detailsEl.value.trim() || "None provided";
+        const isInquiry = requestType === "Data Access or General Support Inquiry";
+
+        const subject = requestType + " — " + APP_NAME;
+
+        const lines = [
+          "Hello " + APP_NAME + " Support Team,",
+          "",
+          "I would like to submit the following request:",
+          "",
+          "App: " + APP_NAME + " (" + PACKAGE_ID + ")",
+          "Request Type: " + requestType,
+          "Account / Contact Email: " + accountEmail,
+          "In-Game Display Name: " + displayName,
+          "Sign-In Method: " + signInMethod,
+          "Platform: " + platform,
+          "",
+          "Additional Details:",
+          details,
+          ""
+        ];
+
+        if (!isInquiry) {
+          lines.push(
+            "Confirmation: I confirm that I am the account owner (or parent/legal guardian) and understand that permanently deleting my account and synced cloud data cannot be undone.",
+            ""
+          );
+        }
+
+        lines.push("Thank you.");
+
+        return {
+          subject: subject,
+          body: lines.join("\r\n"),
+          displayBody: lines.join("\n")
+        };
+      }
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        if (!form.reportValidity()) {
+          return;
+        }
+
+        const payload = buildEmailPayload();
+        const mailtoUrl =
+          "mailto:" +
+          SUPPORT_EMAIL +
+          "?subject=" +
+          encodeURIComponent(payload.subject) +
+          "&body=" +
+          encodeURIComponent(payload.body);
+
+        const gmailUrl =
+          "https://mail.google.com/mail/?view=cm&fs=1" +
+          "&to=" +
+          encodeURIComponent(SUPPORT_EMAIL) +
+          "&su=" +
+          encodeURIComponent(payload.subject) +
+          "&body=" +
+          encodeURIComponent(payload.displayBody);
+
+        lastPlainText =
+          "To: " +
+          SUPPORT_EMAIL +
+          "\nSubject: " +
+          payload.subject +
+          "\n\n" +
+          payload.displayBody;
+
+        previewBox.textContent = lastPlainText;
+        retryMailtoBtn.href = mailtoUrl;
+        openGmailBtn.href = gmailUrl;
+        copyStatus.textContent = "";
+        mailPreview.classList.add("visible");
+        mailPreview.scrollIntoView({ behavior: "smooth", block: "nearest" });
+
+        // Launch the user's default mail client with the pre-filled email.
+        window.location.href = mailtoUrl;
+      });
+
+      copyRequestBtn.addEventListener("click", function () {
+        if (!lastPlainText) return;
+
+        function onCopied() {
+          copyStatus.textContent = "Copied to clipboard!";
+          setTimeout(function () {
+            copyStatus.textContent = "";
+          }, 3000);
+        }
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(lastPlainText).then(onCopied).catch(fallbackCopy);
+        } else {
+          fallbackCopy();
+        }
+
+        function fallbackCopy() {
+          const temp = document.createElement("textarea");
+          temp.value = lastPlainText;
+          temp.setAttribute("readonly", "");
+          temp.style.position = "fixed";
+          temp.style.opacity = "0";
+          document.body.appendChild(temp);
+          temp.select();
+          try {
+            document.execCommand("copy");
+            onCopied();
+          } catch (_) {
+            copyStatus.textContent = "Please select and copy the text above.";
+          }
+          document.body.removeChild(temp);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
