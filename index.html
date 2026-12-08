@@ -124,6 +124,11 @@
       margin-bottom: 8px;
     }
 
+    li ul {
+      margin-top: 8px;
+      margin-bottom: 6px;
+    }
+
     a {
       color: var(--accent);
       text-decoration: none;
@@ -244,6 +249,8 @@
           If you choose to sign in (via Email or Google), we sync your game progress, profile, and leaderboard score
           using <strong>Supabase</strong>. The App also uses <strong>Google AdMob</strong> to display ads and
           <strong>Google Play Billing / Apple App Store</strong> to process optional in-app purchases.
+          The App is designed to be family-friendly and follows the
+          <a href="#families-policy">Google Play Families Policy</a> to protect children's privacy.
           We do <strong>not</strong> sell your personal information.
         </p>
       </div>
@@ -293,8 +300,11 @@
       <p>
         You can limit ad personalization or reset your Advertising ID at any time through your device settings
         (Android: <em>Settings &gt; Privacy &gt; Ads</em>; iOS: <em>Settings &gt; Privacy &amp; Security &gt; Tracking</em>).
-        Purchasing the optional <strong>Remove Ads</strong> item removes banner and interstitial ads; optional rewarded
-        ads remain available only when you explicitly choose to watch them.
+        For children and users of unknown age, personalized advertising, remarketing, and transmission of persistent
+        advertising identifiers (such as AAID) are prohibited under our
+        <a href="#families-policy">Google Play Families Policy</a> commitments, and ads are served exclusively via
+        Google Play Families Self-Certified Ads SDKs in non-personalized, child-appropriate mode.
+        Purchasing the optional <strong>Remove Ads</strong> item permanently disables ads in the App.
       </p>
 
       <h3>D. In-App Purchases</h3>
@@ -353,6 +363,10 @@
           <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
         </li>
         <li>
+          <strong>Google Play Families Policies</strong> (Child Safety &amp; Families Compliance):
+          <a href="https://support.google.com/googleplay/android-developer/answer/9893335" target="_blank" rel="noopener noreferrer">https://support.google.com/googleplay/android-developer/answer/9893335</a>
+        </li>
+        <li>
           <strong>Apple App Store</strong> (iOS In-App Purchases, where applicable):
           <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">https://www.apple.com/legal/privacy/</a>
         </li>
@@ -392,14 +406,170 @@
         by their respective retention policies.
       </p>
 
-      <h2>7. Children's Privacy</h2>
+      <h2 id="families-policy">7. Children's Privacy &amp; Google Play Families Policy</h2>
+      <div class="highlight-box">
+        <p>
+          <strong>Block Puzzle Blast</strong> is a family-friendly puzzle game designed for a general and mixed
+          audience (including families and children) and adheres to the
+          <a href="https://support.google.com/googleplay/android-developer/answer/9893335" target="_blank" rel="noopener noreferrer">Google Play Families Policies</a>,
+          as well as the U.S. <strong>Children's Online Privacy Protection Act (COPPA)</strong>, the
+          <strong>EU/UK General Data Protection Regulation (GDPR)</strong>, and other applicable children's privacy laws.
+          Full core gameplay is available in <strong>Guest Mode</strong> without creating an account or providing
+          personal information.
+        </p>
+      </div>
+
+      <h3>A. Target Audience, App Content &amp; Functionality</h3>
+      <ul>
+        <li>
+          <strong>Age-Appropriate Content:</strong> All in-app content, visuals, audio, and store listing assets
+          accessible to children are appropriate for children and families. The App does not include violence, gore,
+          shocking content, adult or sexually suggestive themes, real or simulated gambling, dating features, or
+          promotion of alcohol, tobacco, or controlled substances.
+        </li>
+        <li>
+          <strong>Native App Functionality:</strong> The App provides a standalone native puzzle game experience. It
+          does not merely provide a webview of a website, drive affiliate traffic, or link children to external websites
+          that violate Google Play policies.
+        </li>
+        <li>
+          <strong>Play Console Declarations:</strong> We accurately declare and maintain our App's Target Audience and
+          Content, Data Safety disclosures, and IARC Content Rating Questionnaire in the Google Play Console, and update
+          these disclosures whenever the App changes.
+        </li>
+      </ul>
+
+      <h3>B. Children's Data Practices &amp; Persistent Identifiers</h3>
+      <ul>
+        <li>
+          <strong>Transparent Disclosure:</strong> All personal and sensitive data collected by the App and its
+          integrated APIs or SDKs is disclosed in Sections 2 through 4 of this Privacy Policy.
+        </li>
+        <li>
+          <strong>No Persistent Identifiers from Children:</strong> For children and users of unknown age, the App does
+          <strong>not</strong> transmit persistent device identifiers—including the <strong>Android Advertising ID
+          (AAID)</strong>, <strong>SIM Serial</strong>, <strong>Build Serial</strong>, <strong>BSSID</strong>,
+          <strong>MAC address</strong>, <strong>SSID</strong>, <strong>IMEI</strong>, or <strong>IMSI</strong>.
+        </li>
+        <li>
+          <strong>Minimal Device Permissions:</strong> The App does <strong>not</strong> request or collect device phone
+          numbers (<code>TelephonyManager</code>), precise location data, camera or microphone sensor data, contacts, or
+          Bluetooth / Companion Device Manager permissions.
+        </li>
+        <li>
+          <strong>No Personal Information Without Consent:</strong> We do not knowingly collect personal information
+          (such as email addresses) from children under the age of 13 (or the applicable minimum age of digital consent
+          in your jurisdiction) without verifiable parental consent.
+        </li>
+      </ul>
+
+      <h3>C. APIs &amp; Third-Party SDKs</h3>
       <p>
-        <strong>Block Puzzle Blast</strong> is intended for a general audience and is not directed to children under
-        the age of 13 (or the applicable minimum digital consent age in your jurisdiction). We do not knowingly collect
-        personal information from children under 13. If you believe that a child has provided us with personal
-        information, please contact us at
-        <a href="mailto:shehawy.ai.work@gmail.com">shehawy.ai.work@gmail.com</a>
-        and we will promptly delete such information.
+        We implement third-party APIs and SDKs in compliance with Google Play Families requirements:
+      </p>
+      <ul>
+        <li>
+          APIs and SDKs used when serving children or users of unknown age are limited to versions and configurations
+          approved for child-directed / Families-compliant services.
+        </li>
+        <li>
+          Optional account features that use third-party authentication (such as Email/Password or Google OAuth via
+          Supabase) are <strong>never required</strong> to access gameplay—players can always use <strong>Guest
+          Mode</strong>—and are not intended for children without parental supervision or appropriate age screening.
+        </li>
+      </ul>
+
+      <h3>D. Families Ads &amp; Monetization Requirements</h3>
+      <p>
+        All advertisements, cross-promotions, and in-app purchase offers in the App follow the
+        <strong>Google Play Families Ads and Monetization Policy</strong>:
+      </p>
+      <ul>
+        <li>
+          <strong>Families Self-Certified Ads SDKs Only:</strong> Any ads displayed to children or users of unknown age
+          are served exclusively through Google Play Families Self-Certified Ads SDKs (Google AdMob).
+        </li>
+        <li>
+          <strong>No Personalized Advertising or Remarketing:</strong> Interest-based (personalized) advertising and
+          remarketing are strictly prohibited for children and users of unknown age. Only contextual, non-personalized
+          ads may be shown.
+        </li>
+        <li>
+          <strong>Child-Appropriate Ad Content:</strong> Inappropriate ad categories—including mature or sexually
+          suggestive content, violent or graphic content, real or simulated gambling/sweepstakes, dating services,
+          alcohol/tobacco/controlled substances, and age-inappropriate media or games—are prohibited for child users.
+        </li>
+        <li>
+          <strong>Non-Disruptive &amp; Non-Deceptive Ad Formats:</strong>
+          <ul>
+            <li>No disruptive ad walls or full-screen ads without a clear, easy-to-use dismiss option.</li>
+            <li>Full-screen or gameplay-interrupting ads (including interstitial and opt-in rewarded ads) shown to children or users of unknown age must be clearly distinguishable from app content and closeable after 5 seconds where required under Families Policy rules.</li>
+            <li>No interstitial ads are shown immediately upon app launch.</li>
+            <li>No multiple ad placements are displayed simultaneously on a single page or within a single banner placement.</li>
+            <li>No deceptive ad placements, sudden pop-ups over gameplay controls, dismiss buttons that trigger additional ads, or shocking/emotionally manipulative tactics to encourage ad clicks or purchases.</li>
+          </ul>
+        </li>
+        <li>
+          <strong>Virtual Currency vs. Real-World Money:</strong> The App clearly distinguishes between virtual in-game
+          currency (<strong>Gems</strong>, earned through gameplay or optional rewarded ads) and real-money in-app
+          purchases, which display localized store prices and are processed exclusively through Google Play Billing or
+          the Apple App Store.
+        </li>
+      </ul>
+
+      <h3>E. Social Features &amp; Augmented Reality (AR)</h3>
+      <ul>
+        <li>
+          <strong>No Open Social Networking or Chat:</strong> Block Puzzle Blast does <strong>not</strong> include
+          freeform chat rooms, direct messaging, anonymous chat, or user-to-user media sharing. The optional global
+          leaderboard shows only a player's chosen display name, preset avatar icon, high score, and best combo (never
+          an email address or personal contact details) and is never required to play.
+        </li>
+        <li>
+          <strong>No Augmented Reality (AR):</strong> The App does <strong>not</strong> use Augmented Reality features
+          and does <strong>not</strong> require VR/AR headsets or devices advised against use by children.
+        </li>
+      </ul>
+
+      <h3>F. Legal Compliance &amp; Parental Rights</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Families Policy Area</th>
+            <th>Block Puzzle Blast Practice</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="Families Policy Area">Content &amp; Functionality</td>
+            <td data-label="Block Puzzle Blast Practice">Family-friendly native puzzle game; no mature themes, gambling, violence, or webview wrappers.</td>
+          </tr>
+          <tr>
+            <td data-label="Families Policy Area">Data &amp; Identifiers</td>
+            <td data-label="Block Puzzle Blast Practice">Guest Mode requires no personal data; no AAID, IMEI, IMSI, MAC, SIM/Build Serial, phone number, or location transmitted for children or unknown-age users.</td>
+          </tr>
+          <tr>
+            <td data-label="Families Policy Area">Ads &amp; Monetization</td>
+            <td data-label="Block Puzzle Blast Practice">Google Play Families Self-Certified SDK (AdMob) only; non-personalized, child-appropriate ads for child/unknown-age users; clear virtual vs. real currency distinction.</td>
+          </tr>
+          <tr>
+            <td data-label="Families Policy Area">Social &amp; AR Safety</td>
+            <td data-label="Block Puzzle Blast Practice">No chat, messaging, user media sharing, or AR/VR features; optional leaderboard exposes no personal contact details.</td>
+          </tr>
+          <tr>
+            <td data-label="Families Policy Area">Legal Compliance</td>
+            <td data-label="Block Puzzle Blast Practice">Designed to comply with COPPA, GDPR, and Google Play Families Policies.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        <strong>Parental Controls &amp; Data Requests:</strong> Parents and legal guardians can manage or restrict
+        in-app purchases using platform parental controls such as <strong>Google Play Family Link</strong> (Android) or
+        <strong>Apple Screen Time</strong> (iOS). If you are a parent or guardian and believe that your child has
+        provided personal information to us, or if you wish to review, restrict, or delete your child's data, please
+        contact us at
+        <a href="mailto:shehawy.ai.work@gmail.com?subject=Children%27s%20Privacy%20%2F%20Families%20Policy%20Request%20%E2%80%94%20Block%20Puzzle%20Blast">shehawy.ai.work@gmail.com</a>
+        and we will promptly verify and fulfill your request (including permanent deletion within 30 days).
       </p>
 
       <h2>8. Your Privacy Rights</h2>
